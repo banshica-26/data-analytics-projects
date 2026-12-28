@@ -9,7 +9,8 @@ This repository contains my hands-on data analytics projects, showcasing my skil
 - Power BI
 - SQL
 - Python
-- Pandas & NumPy
+- Pandas
+- NumPy
 
 ## 📁 Projects
 
@@ -20,9 +21,16 @@ This repository contains my hands-on data analytics projects, showcasing my skil
 ### 2. Power BI Projects
 - Interactive dashboards and business data visualizations.
 
+### 3. Python & Pandas Projects
+- Data Cleaning and Preprocessing
+- Data Manipulation using Pandas
+- Exploratory Data Analysis (EDA)
+- Data Analysis using NumPy
+
 ## 🎯 Skills Demonstrated
 - Data Cleaning & Preprocessing
 - Exploratory Data Analysis (EDA)
+- Data Manipulation
 - Data Visualization
 - Dashboard Development
 - Business Insights
