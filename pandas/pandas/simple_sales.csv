@@ -1,0 +1,516 @@
+order_id,customer_name,city,order_date,category,product,price,quantity,discount_percent,payment_method,rating
+1293,Sneha Sharma,Delhi,2026-03-19,Audio,boAt Headphones,1499,1,15,Debit Card,4
+1441,Karthik Gupta,Chennai,2026-10-12,Kitchen,Steel Flask,749,1,10,Net Banking,
+1221,Rahul Sharma,Chennai,2026-07-30,Apparel,Levi's Jeans,2299,3,20,UPI,5
+1290,Sneha Iyer,Mumbai,2026-05-28,Books,Atomic Habits,499,2,20,COD,
+1116,Sneha Nair,Chennai,2026-08-14,Books,Atomic Habits,499,2,5,UPI,4
+1176,Priya Gupta,Chennai,2026-05-02,Footwear,Nike Running Shoes,3995,3,0,Credit Card,
+1025,Priya Iyer,,2026-01-26,Footwear,Nike Running Shoes,3995,1,5,Credit Card,4
+1334,Arjun Patel,Hyderabad,2026-02-21,Footwear,Nike Running Shoes,3995,2,20,COD,4
+1356,Priya Kumar,Hyderabad,2026-03-15,Kitchen,Induction Cooktop,2799,3,15,COD,4
+1003,Sneha Gupta,Pune,2026-10-08,Mobile,Redmi Note 13,16999,2,0,UPI,3
+1300,Pooja Patel,Mumbai,2026-08-25,Kitchen,Steel Flask,749,2,0,Credit Card,3
+1037,Kavya Patel,Hyderabad,2026-05-29,Mobile,Samsung Galaxy M34,14999,1,0,Debit Card,4
+1123,Aditya Rao,Mumbai,,Mobile,Redmi Note 13,16999,4,10,COD,4
+1295,Sneha Gupta,Mumbai,2026-02-04,Mobile,Redmi Note 13,16999,3,0,COD,5
+1309,Rohan Iyer,Chennai,2026-04-27,Footwear,Nike Running Shoes,3995,1,10,Credit Card,2
+1458,Rohan Gupta,Mumbai,2026-04-25,Apparel,Levi's Jeans,2299,3,20,Net Banking,3
+1114,Aditya Rao,Bengaluru,2026-02-02,Kitchen,Induction Cooktop,2799,3,10,Net Banking,2
+1083,Karthik Sharma,Pune,2026-04-16,Apparel,Levi's Jeans,2299,1,10,Debit Card,5
+1317,Meera Nair,Mumbai,2026-02-03,Audio,Sony Earbuds,4490,1,5,Debit Card,5
+1227,Karthik Kumar,Hyderabad,2026-01-01,Mobile,Samsung Galaxy M34,14999,1,0,Credit Card,5
+1418,Pooja Reddy,Bengaluru,2026-09-28,Mobile,Redmi Note 13,16999,,0,UPI,5
+1306,Rahul Sharma,Pune,2026-07-07,Audio,boAt Headphones,1499,4,5,COD,5
+1189,Neha Rao,Bengaluru,2026-08-11,Audio,boAt Headphones,1499,1,20,Credit Card,2
+1294,Kavya Iyer,hyderabad,2026-01-25,Kitchen,Steel Flask,749,2,5,Net Banking,5
+1113,Divya Patel,Kolkata,,Footwear,Nike Running Shoes,3995,1,10,COD,5
+1118,Priya Gupta,Mumbai,2026-06-19,Audio,boAt Headphones,1499,3,0,Credit Card,5
+1111,Karthik Das,Pune,2026-05-13,Kitchen,Steel Flask,749,1,10,Net Banking,5
+1486, Meera Das ,Delhi,2026-06-17,Kitchen,Induction Cooktop,2799,4,5,UPI,2
+1376,Kavya Patel,Bengaluru,2026-08-25,Apparel,Cotton Kurti,899,3,20,Credit Card,4
+1041,Ananya Patel,Delhi,2026-05-13,Apparel,Levi's Jeans,2299,1,0,Net Banking,4
+1392,Aarav Reddy,Delhi,2026-01-01,Audio,boAt Headphones,1499,4,15,cod,2
+1383,Arjun Reddy,Delhi,2026-06-20,Mobile,Samsung Galaxy M34,14999,3,20,Debit Card,4
+1203,Rohan Reddy,Kolkata,,Kitchen,Induction Cooktop,2799,1,15,COD,1
+1235,Priya Kumar,Delhi,2026-07-31,Mobile,Redmi Note 13,16999,1,0,UPI,3
+1001,Ananya Iyer,Bengaluru,2026-01-25,Apparel,Cotton Kurti,899,4,15,UPI,4
+1026,Arjun Kumar,Bengaluru,2026-09-21,Audio,Sony Earbuds,4490,1,10,COD,4
+1156,Arjun Iyer,,2026-10-06,Audio,Sony Earbuds,4490,1,0,Debit Card,4
+1172,Arjun Nair,delhi,2026-03-15,Apparel,Cotton Kurti,899,1,15,net banking,4
+1413,Arjun Iyer,Chennai,2026-09-13,Kitchen,Induction Cooktop,2799,1,0,Debit Card,5
+1085,Vikram Das,Pune,2026-03-21,Audio,boAt Headphones,1499,3,5,Credit Card,5
+1248,Kavya Rao,Mumbai,2026-10-19,Mobile,Redmi Note 13,16999,4,10,UPI,4
+1278,Meera Sharma,Kolkata,2026-07-21,Audio,boAt Headphones,1499,1,20,Debit Card,4
+1061,Karthik Reddy,Chennai,2026-07-09,Books,Atomic Habits,499,1,0,Net Banking,4
+1327,Aditya Singh,Chennai,2026-05-19,Mobile,Redmi Note 13,16999,1,10,Net Banking,1
+1173,Aditya Das,hyderabad,2026-09-01,Apparel,Cotton Kurti,899,3,10,Credit Card,3
+1186,SNEHA GUPTA,Hyderabad,2026-02-25,Mobile,Samsung Galaxy M34,14999,1,20,UPI,4
+1268,Aarav Kumar,,,Audio,Sony Earbuds,4490,1,20,Net Banking,3
+1380,karthik patel,Hyderabad,2026-08-27,Apparel,Cotton Kurti,899,2,20,UPI,1
+1424,Arjun Kumar,Chennai,2026-09-22,Apparel,Levi's Jeans,2299,1,10,COD,4
+1091,Karthik Sharma,Delhi,2026-02-08,Mobile,Samsung Galaxy M34,14999,2,20,COD,4
+1030,Arjun Iyer,Mumbai,2026-07-19,Books,Atomic Habits,499,3,10,Debit Card,4
+1259,Ananya Nair,Pune,2026-02-16,Mobile,Samsung Galaxy M34,14999,3,5,credit card,5
+1285,Neha Das,Pune,2026-02-15,Apparel,Levi's Jeans,2299,1,5,Debit Card,3
+1430,Pooja Gupta,Hyderabad,2026-07-22,Audio,boAt Headphones,1499,2,10,Debit Card,3
+1432,Priya Patel,Pune,2026-06-01,Mobile,Redmi Note 13,16999,2,5,Net Banking,3
+1137,Divya Singh,Chennai,2026-04-29,Books,Atomic Habits,499,,5,UPI,
+1049,Rohan Kumar,Hyderabad,2026-01-17,Kitchen,Induction Cooktop,2799,3,20,Debit Card,4
+1493,Divya Rao,Pune,2026-10-11,Kitchen,Induction Cooktop,,2,0,COD,4
+1249,Karthik Reddy,kolkata,2026-04-28,Audio,Sony Earbuds,4490,2,15,UPI ,
+1256,Neha Gupta,Bengaluru,2026-05-08,Footwear,Nike Running Shoes,3995,2,15,UPI,4
+1289,Divya Singh,Delhi,2026-05-03,Audio,boAt Headphones,1499,2,10,Credit Card,4
+1007,Arjun Nair,Hyderabad,2026-08-09,Audio,boAt Headphones,1499,1,20,Net Banking,
+1069,Aditya Singh,Mumbai,2026-05-16,Apparel,Levi's Jeans,2299,1,15,COD,4
+1153,Vikram Iyer,Pune,2026-04-27,Books,Atomic Habits,499,2,20,Net Banking,4
+1321,Karthik Kumar,Hyderabad,2026-08-16,Books,Atomic Habits,499,1,10,Credit Card,4
+1136,Meera Nair,Pune,2026-05-30,Apparel,Levi's Jeans,2299,2,15,Debit Card,5
+1140,Priya Nair,Delhi,2026-03-31,Kitchen,Steel Flask,749,3,5,UPI,4
+1151,Rohan Singh,Kolkata,2026-07-02,Footwear,Nike Running Shoes,3995,4,10,COD,
+1196,Rahul Gupta,Chennai,2026-10-06,Mobile,Redmi Note 13,16999,2,5,Credit Card,5
+1415,Neha Reddy,Mumbai,2026-03-18,Kitchen,Steel Flask,749,1,5,COD,5
+1368,Rohan Reddy,Chennai,2026-02-04,Mobile,Redmi Note 13,16999,1,20,Debit Card,3
+1328, Kavya Gupta ,Mumbai,2026-10-06,Footwear,Nike Running Shoes,3995,1,0,Credit Card,3
+1229,Ananya Sharma,Chennai,,Mobile,Samsung Galaxy M34,14999,2,10,Net Banking,5
+1396,Kavya Sharma,Hyderabad,,Mobile,Redmi Note 13,16999,1,0,UPI,1
+1322,Arjun Gupta,Hyderabad,2026-03-27,Apparel,Cotton Kurti,899,2,10,Credit Card,4
+1411,Rahul Sharma,Kolkata,2026-06-19,Audio,Sony Earbuds,4490,1,0,Credit Card,4
+1430,Pooja Gupta,Hyderabad,2026-07-22,Audio,boAt Headphones,1499,2,10,Debit Card,3
+1233,Meera Nair,Kolkata,2026-04-15,Mobile,Redmi Note 13,16999,2,15,Net Banking,4
+1307,Aarav Das,Chennai,2026-09-03,Apparel,Levi's Jeans,2299,2,5,COD,5
+1121,Aarav Kumar,Hyderabad,2026-04-06,Footwear,Nike Running Shoes,3995,2,0,Debit Card,3
+1228,Kavya Nair,Hyderabad,2026-02-08,Apparel,Cotton Kurti,899,2,5,Net Banking,4
+1177, Neha Rao ,Chennai,2026-07-08,Kitchen,Steel Flask,749,4,0,credit card,3
+1018,neha iyer,Bengaluru,2026-03-14,Audio,boAt Headphones,1499,2,20,COD,
+1088,Sneha Iyer,delhi,2026-08-21,Mobile,Redmi Note 13,16999,1,5,COD,2
+1158,NEHA SINGH,Hyderabad,2026-02-28,Audio,Sony Earbuds,4490,1,5,Debit Card,3
+1135,Vikram Iyer,Pune,2026-02-22,Apparel,Cotton Kurti,899,2,15,UPI,2
+1096,Kavya Kumar,Pune,2026-04-12,Footwear,Nike Running Shoes,3995,3,0,COD,2
+1420,Divya Sharma,Mumbai,2026-03-11,Apparel,Cotton Kurti,899,4,10,COD,3
+1017,Aditya Iyer,,2026-07-01,Mobile,Samsung Galaxy M34,14999,,15,COD,5
+1400,Kavya Das,Pune,2026-03-13,Kitchen,Induction Cooktop,2799,1,20,Credit Card ,1
+1342,Ananya Singh,Mumbai,2026-05-28,Kitchen,Induction Cooktop,2799,,5,COD,3
+1078,Rohan Sharma,Kolkata,2026-01-24,Mobile,Redmi Note 13,16999,4,15,UPI,4
+1360,Rahul Reddy,Delhi,2026-08-28,Apparel,Cotton Kurti,899,4,20,COD,4
+1201,Ananya Sharma,Kolkata,2026-07-28,Footwear,Nike Running Shoes,3995,3,15,COD,4
+1497,Divya Kumar,Delhi,2026-07-04,Apparel,Cotton Kurti,899,1,5,COD,3
+1204,Sneha Reddy,Kolkata,2026-01-08,Books,Atomic Habits,499,2,0,upi,3
+1428,Aditya Iyer,Bengaluru,2026-06-19,Kitchen,Steel Flask,749,1,15,UPI,2
+1422,Rahul Patel,Delhi,2026-06-04,Apparel,Cotton Kurti,899,1,15,Credit Card,5
+1410,Pooja Nair,Chennai,2026-07-11,Mobile,Redmi Note 13,16999,1,0,Net Banking,4
+1427,Neha Das,Hyderabad,2026-02-21,Audio,boAt Headphones,1499,1,10,Net Banking,3
+1165,Karthik Das,Chennai,2026-02-11,Books,Atomic Habits,499,3,20,UPI,5
+1251,Ananya Reddy,Pune,2026-07-15,Kitchen,Steel Flask,749,1,0,UPI,2
+1479,Pooja Iyer,Chennai,2026-10-26,Kitchen,Steel Flask,749,1,20,Net Banking,4
+1059,Rahul Kumar,Hyderabad,2026-03-25,Mobile,Redmi Note 13,16999,3,5,COD,
+1351,ananya singh,Pune,2026-09-12,Mobile,Samsung Galaxy M34,14999,2,0,Net Banking,3
+1395,Aditya Reddy,Bengaluru,2026-06-06,Audio,Sony Earbuds,4490,1,5,UPI,4
+1080,Aarav Gupta,Pune,2026-09-15,Apparel,Levi's Jeans,2299,4,5,cod,1
+1473,Neha Patel,,2026-10-01,Kitchen,Induction Cooktop,2799,1,0,Credit Card,
+1087,Aarav Iyer,Kolkata,2026-07-27,Footwear,Nike Running Shoes,3995,3,0,UPI,4
+1002,Sneha Das,Mumbai,2026-10-23,Mobile,Samsung Galaxy M34,14999,2,0,Net Banking,1
+1219,SNEHA DAS,Pune,2026-06-05,Audio,boAt Headphones,1499,1,10,Debit Card,3
+1436,Rohan Sharma,,2026-07-08,Audio,Sony Earbuds,4490,2,10,Net Banking,5
+1487,NEHA RAO,Delhi,2026-09-08,Audio,Sony Earbuds,4490,1,0,UPI,3
+1019,Priya Kumar,Hyderabad,2026-10-15,Kitchen,Induction Cooktop,2799,4,0,UPI,4
+1016,Arjun Iyer,Mumbai,,Mobile,Samsung Galaxy M34,14999,2,20,UPI,4
+1426,Priya Patel,Kolkata,2026-07-07,Audio,boAt Headphones,1499,1,15,UPI,5
+1428,Aditya Iyer,Bengaluru,2026-06-19,Kitchen,Steel Flask,749,1,15,UPI,2
+1064,Meera Kumar,Hyderabad,,Footwear,Nike Running Shoes,3995,2,0,Debit Card,4
+1269,Meera Reddy,Mumbai,2026-04-22,Kitchen,Induction Cooktop,,1,10,UPI,3
+1357,Karthik Sharma,Hyderabad,2026-02-18,Audio,Sony Earbuds,4490,2,5,Credit Card,5
+1077,Karthik Patel,Pune,2026-06-07,Books,Atomic Habits,499,2,15,Credit Card ,2
+1372,Aditya Reddy,Mumbai,2026-04-10,Kitchen,Steel Flask,749,2,0,Net Banking,4
+1337,Aarav Iyer,Pune,2026-07-01,Mobile,Samsung Galaxy M34,14999,4,5,UPI,4
+1194,kavya nair,Delhi,2026-07-13,Books,Atomic Habits,499,4,0,Credit Card ,2
+1365,Neha Kumar,Kolkata,2026-08-12,Kitchen,Induction Cooktop,2799,4,15,Net Banking,5
+1065,Meera Iyer,Chennai,2026-07-24,Kitchen,Induction Cooktop,,1,0,UPI,4
+1315,Ananya Kumar,Hyderabad,2026-06-22,Footwear,Nike Running Shoes,,2,15,Credit Card,4
+1302,Sneha Nair,Hyderabad,2026-09-19,Apparel,Cotton Kurti,899,2,0,UPI,2
+1102,Meera Iyer,Delhi,2026-04-03,Mobile,Redmi Note 13,16999,2,0,UPI,1
+1303,Pooja Patel,Chennai,2026-04-27,Audio,Sony Earbuds,4490,4,10,Credit Card,5
+1435,Priya Das,Hyderabad,2026-06-29,Apparel,Cotton Kurti,899,1,20,Net Banking,4
+1237,Divya Singh,Kolkata,2026-04-20,Apparel,Cotton Kurti,899,3,5,Net Banking,3
+1242,Divya Iyer,Chennai,2026-08-21,Apparel,Cotton Kurti,899,2,0,Net Banking,5
+1146,Karthik Iyer,Bengaluru,2026-05-29,Mobile,Samsung Galaxy M34,14999,2,5,COD,4
+1124,Arjun Reddy,Kolkata,2026-07-02,Mobile,Redmi Note 13,16999,4,5,Credit Card,
+1162,Aditya Singh,Delhi,2026-04-21,Mobile,Samsung Galaxy M34,14999,2,10,COD,3
+1045,Vikram Patel,Hyderabad,2026-01-01,Books,Atomic Habits,499,2,5,UPI,4
+1117,Neha Sharma,Delhi,2026-04-23,Audio,boAt Headphones,,2,5,UPI,3
+1494,Meera Gupta,chennai,,Audio,Sony Earbuds,4490,2,0,UPI,4
+1452,arjun rao,Chennai,2026-06-23,Mobile,Redmi Note 13,16999,2,20,UPI,4
+1119,Rohan Nair,Bengaluru,2026-02-25,Kitchen,Induction Cooktop,2799,2,10,debit card,3
+1230,Divya Das,Pune,,Kitchen,Steel Flask,749,1,20,COD,4
+1481,Meera Gupta,Kolkata,2026-03-19,Footwear,Nike Running Shoes,3995,1,0,COD,
+1245,Meera Reddy,Kolkata,2026-06-13,Apparel,Levi's Jeans,2299,4,0,COD,2
+1419,Rohan Rao,Delhi,2026-04-18,Audio,Sony Earbuds,4490,1,0,Credit Card,5
+1454,Meera Gupta,Chennai,2026-07-29,Audio,boAt Headphones,1499,4,15,COD,4
+1193,Vikram Kumar,chennai,2026-07-30,Apparel,Levi's Jeans,2299,2,10,Debit Card,5
+1055,Neha Reddy,Chennai,2026-05-31,Footwear,Nike Running Shoes,3995,2,5,Debit Card,4
+1232,Aarav Das,Chennai,2026-07-16,Footwear,Nike Running Shoes,3995,3,0,Debit Card,4
+1384,Neha Reddy,Hyderabad,2026-03-07,Audio,Sony Earbuds,,1,0,Credit Card,4
+1105,Meera Sharma,Delhi,2026-10-19,Footwear,Nike Running Shoes,3995,2,20,Credit Card,3
+1004,Priya Das,Hyderabad,2026-09-26,Footwear,Nike Running Shoes,3995,1,20,cod,4
+1447,Kavya Patel,Bengaluru,2026-04-24,Audio,Sony Earbuds,4490,1,5,credit card,4
+1453,Neha Nair,Hyderabad,2026-06-24,Kitchen,Steel Flask,,3,5,COD,5
+1499,Rohan Gupta,Mumbai,2026-08-08,Mobile,Samsung Galaxy M34,14999,4,20,cod,5
+1488,Kavya Reddy,kolkata,2026-06-22,Mobile,Redmi Note 13,,2,15,Credit Card,1
+1217,Sneha Kumar,Bengaluru,2026-05-03,Kitchen,Steel Flask,749,1,0,UPI,5
+1157,Pooja Rao,Mumbai,2026-06-29,Audio,boAt Headphones,1499,1,20,Debit Card,5
+1057,Aditya Das,Hyderabad,2026-02-08,Audio,Sony Earbuds,4490,2,0,Debit Card,5
+1292,Aarav Gupta,Chennai,2026-06-12,Audio,Sony Earbuds,4490,1,5,Debit Card,5
+1006, Meera Nair ,Mumbai,2026-06-27,Apparel,Cotton Kurti,899,2,5,upi,5
+1353,Ananya Das,Mumbai,,Audio,boAt Headphones,1499,2,15,COD,1
+1442, Arjun Kumar ,,2026-07-30,Audio,boAt Headphones,1499,2,0,Net Banking,3
+1185,Neha Iyer,Kolkata,2026-07-07,Footwear,Nike Running Shoes,3995,1,20,Credit Card,3
+1145,Vikram Singh,Delhi,2026-05-10,Books,Atomic Habits,499,,0,COD,4
+1042,Arjun Patel,Delhi,2026-05-19,Mobile,Redmi Note 13,16999,2,10,Credit Card,5
+1035,priya kumar,Bengaluru,2026-05-18,Kitchen,Induction Cooktop,2799,1,0,COD,5
+1202,Ananya Reddy,Hyderabad,2026-08-17,Mobile,Redmi Note 13,16999,2,15,COD,5
+1224,ADITYA GUPTA,Hyderabad,2026-08-07,Books,Atomic Habits,499,1,5,Debit Card,5
+1408,Divya Kumar,Kolkata,2026-06-11,Apparel,Cotton Kurti,899,1,10,COD,5
+1250,Kavya Patel,Bengaluru,2026-10-12,Mobile,Samsung Galaxy M34,14999,2,5,Net Banking,3
+1382,Meera Nair,delhi,2026-07-24,Apparel,Levi's Jeans,2299,1,0,Credit Card,5
+1014,Sneha Rao,Kolkata,2026-01-01,Books,Atomic Habits,499,3,5,COD,2
+1155,Karthik Rao,Delhi,2026-09-15,Apparel,Levi's Jeans,2299,2,0,COD,3
+1433,Divya Sharma,Bengaluru,2026-03-26,Mobile,Samsung Galaxy M34,14999,1,15,Net Banking,5
+1169,PRIYA IYER,Chennai,2026-01-30,Apparel,Levi's Jeans,2299,1,0,COD,1
+1373,Karthik Nair,Bengaluru,2026-01-30,Books,Atomic Habits,499,1,10,UPI,5
+1366,Arjun Kumar,Bengaluru,2026-02-10,Mobile,Redmi Note 13,16999,2,0,Debit Card,4
+1183,Aditya Kumar,Pune,2026-10-22,Audio,boAt Headphones,1499,1,20,Debit Card ,4
+1089,Arjun Iyer,Bengaluru,2026-01-06,Apparel,Levi's Jeans,2299,4,10,COD,1
+1319,Meera Rao,Mumbai,2026-02-14,Mobile,Samsung Galaxy M34,14999,4,0,UPI,5
+1362, Karthik Patel ,Chennai,2026-04-27,Footwear,Nike Running Shoes,3995,1,20,Net Banking,4
+1490,Aarav Das,Mumbai,2026-10-26,Apparel,Levi's Jeans,2299,1,20,COD,1
+1371,Kavya Das,Hyderabad,2026-02-02,Kitchen,Induction Cooktop,2799,4,0,UPI,
+1378,Pooja Reddy,Kolkata,2026-03-30,Kitchen,Steel Flask,749,4,5,Debit Card,5
+1330,meera kumar,Bengaluru,2026-01-20,Audio,Sony Earbuds,4490,1,0,Net Banking,4
+1271,Aarav Das,Mumbai,2026-03-24,Apparel,Levi's Jeans,2299,4,0,Credit Card,5
+1010,Ananya Das,Mumbai,2026-02-06,Mobile,Samsung Galaxy M34,14999,2,10,Credit Card,4
+1239,Aarav Kumar,Hyderabad,2026-03-04,Mobile,Redmi Note 13,16999,,0,Debit Card,3
+1181,meera singh,kolkata,2026-06-22,Books,Atomic Habits,499,1,10,Credit Card,1
+1101,Priya Sharma,Bengaluru,2026-04-08,Mobile,Samsung Galaxy M34,14999,2,20,COD,5
+1082,Rohan Nair,Delhi,2026-04-29,Audio,Sony Earbuds,4490,1,0,COD,2
+1341,Karthik Sharma,chennai,2026-09-26,Apparel,Cotton Kurti,899,4,0,Debit Card,4
+1318,Pooja Rao,Chennai,2026-01-24,Mobile,Redmi Note 13,16999,4,20,Credit Card,1
+1029,Karthik Reddy,Mumbai,2026-05-23,Kitchen,Induction Cooktop,2799,3,0,Net Banking,5
+1401,Meera Singh,Chennai,2026-02-17,Audio,Sony Earbuds,4490,3,0,UPI,4
+1128,Pooja Singh,Bengaluru,2026-06-14,Books,Atomic Habits,499,4,15,COD,4
+1139,Karthik Gupta,Mumbai,2026-07-25,Kitchen,Steel Flask,749,2,0,Net Banking,4
+1311, Rohan Reddy ,Mumbai,2026-04-12,Audio,boAt Headphones,1499,1,20,Net Banking,
+1022,Ananya Reddy,Hyderabad,2026-01-10,Apparel,Levi's Jeans,2299,2,10,Debit Card,1
+1131,Priya Rao,Pune,2026-10-01,Books,Atomic Habits,499,2,0,Credit Card,3
+1009,neha kumar,Hyderabad,2026-07-23,Apparel,Cotton Kurti,899,2,0,cod,
+1254,Arjun Singh,Mumbai,,Kitchen,Induction Cooktop,2799,2,20,Net Banking,2
+1324,Ananya Rao,Pune,2026-10-06,Audio,Sony Earbuds,4490,,0,Credit Card,3
+1347,Neha Das,,2026-10-08,Kitchen,Induction Cooktop,2799,1,0,COD,5
+1428,Aditya Iyer,Bengaluru,2026-06-19,Kitchen,Steel Flask,749,1,15,UPI,2
+1115,Pooja Patel,Pune,2026-01-20,Audio,boAt Headphones,1499,1,0,debit card,
+1206,Aarav Nair,Kolkata,2026-05-08,Footwear,Nike Running Shoes,3995,4,10,COD,5
+1050,Karthik Gupta,Hyderabad,2026-08-10,Footwear,Nike Running Shoes,3995,,20,UPI,3
+1371,Kavya Das,Hyderabad,2026-02-02,Kitchen,Induction Cooktop,2799,4,0,UPI,
+1132,Sneha Singh,Chennai,2026-10-08,Audio,Sony Earbuds,4490,2,15,Debit Card ,5
+1048,DIVYA IYER,Mumbai,2026-01-28,Apparel,Cotton Kurti,899,1,15,credit card,4
+1407,Meera Patel,Delhi,2026-04-23,Books,Atomic Habits,499,1,20,Debit Card,4
+1053,Kavya Nair,Hyderabad,2026-05-01,Audio,boAt Headphones,1499,4,5,Debit Card,4
+1265,Priya Rao,Bengaluru,2026-03-30,Kitchen,Induction Cooktop,2799,2,10,Credit Card,2
+1210,Vikram Rao,Bengaluru,2026-03-21,Apparel,Cotton Kurti,899,3,0,UPI,3
+1195,Meera Das,Pune,2026-08-31,Mobile,Samsung Galaxy M34,14999,2,5,COD,5
+1350,Sneha Singh,hyderabad,2026-03-24,Mobile,Samsung Galaxy M34,14999,3,15,Credit Card,4
+1470,Rahul Patel,Kolkata,2026-08-30,Mobile,Redmi Note 13,16999,3,0,COD,5
+1287,ananya kumar,Kolkata,2026-06-11,Kitchen,Induction Cooktop,2799,1,0,Net Banking,
+1456,Priya Gupta,Hyderabad,2026-06-11,Apparel,Cotton Kurti,899,1,10,COD,3
+1015,POOJA SINGH,Mumbai,2026-07-25,Kitchen,Induction Cooktop,2799,3,0,UPI,3
+1084,Divya Gupta,Delhi,2026-03-21,Kitchen,Steel Flask,749,3,15,COD,4
+1198,Rohan Nair,Kolkata,2026-02-22,Apparel,Cotton Kurti,899,1,20,Debit Card,5
+1143,Arjun Rao,Delhi,2026-08-09,Kitchen,Induction Cooktop,2799,3,0,UPI,5
+1385,Priya Rao,Pune,2026-01-10,Mobile,Samsung Galaxy M34,14999,3,10,COD,2
+1166,Aditya Patel,Pune,2026-08-18,Audio,Sony Earbuds,4490,1,20,UPI,4
+1214,Sneha Gupta,kolkata,2026-04-02,Apparel,Levi's Jeans,2299,4,5,UPI,
+1489,Vikram Nair,Bengaluru,2026-10-07,Apparel,Cotton Kurti,899,1,10,cod,5
+1020,Kavya Nair,Bengaluru,2026-04-14,Kitchen,Steel Flask,749,1,10,cod,4
+1213,PRIYA PATEL,Pune,2026-08-29,Audio,boAt Headphones,1499,4,0,Debit Card,
+1363,Divya Sharma,Chennai,2026-05-08,Audio,Sony Earbuds,4490,1,5,Credit Card ,2
+1305,ANANYA GUPTA,Pune,2026-03-19,Apparel,Cotton Kurti,899,4,15,COD,1
+1398,Priya Rao,Chennai,2026-10-18,Mobile,Redmi Note 13,16999,4,10,COD,5
+1241,Rahul Nair,Pune,2026-10-27,Mobile,Redmi Note 13,16999,2,10,UPI,5
+1212,Aditya Gupta,Chennai,2026-04-18,Mobile,Redmi Note 13,16999,2,0,Net Banking,5
+1304,Aditya Rao,Pune,2026-09-06,Books,Atomic Habits,499,1,10,COD,
+1197,Rohan Gupta,Hyderabad,2026-03-30,Audio,Sony Earbuds,,4,20,Credit Card,3
+1225,Aditya Rao,Chennai,2026-01-17,Books,Atomic Habits,499,1,0,Debit Card,
+1316,Arjun Singh,Bengaluru,2026-02-14,Mobile,Samsung Galaxy M34,14999,4,0,Net Banking,4
+1148,Sneha Iyer,Hyderabad,2026-06-30,Apparel,Levi's Jeans,2299,3,10,Credit Card,5
+1325,Priya Patel,Pune,2026-05-27,Mobile,Redmi Note 13,16999,1,20,UPI,1
+1345,Aarav Das,Hyderabad,2026-09-22,Apparel,Levi's Jeans,,1,15,Net Banking,2
+1072,Rahul Iyer,delhi,2026-07-25,Footwear,Nike Running Shoes,3995,1,0,Debit Card,5
+1339,Vikram Nair,Mumbai,2026-08-17,Mobile,Redmi Note 13,,2,10,Debit Card,5
+1052,Vikram Nair,,2026-02-03,Mobile,Samsung Galaxy M34,14999,4,0,UPI,5
+1457,Rahul Gupta,Hyderabad,2026-02-12,Audio,boAt Headphones,1499,3,10,Net Banking,5
+1127,Rohan Das,Delhi,,Kitchen,Induction Cooktop,2799,4,0,Credit Card,4
+1141,Rohan Sharma,,2026-02-24,Books,Atomic Habits,499,2,20,Debit Card ,1
+1171,Arjun Gupta,Chennai,2026-02-27,Books,Atomic Habits,499,,0,UPI,4
+1370,Neha Das,Mumbai,2026-07-05,Footwear,Nike Running Shoes,,2,15,Credit Card,4
+1394,Aditya Iyer,,2026-06-10,Audio,boAt Headphones,1499,3,0,COD,5
+1443,Sneha Iyer,Kolkata,2026-09-30,Apparel,Cotton Kurti,899,1,15,Credit Card,5
+1417,Neha Kumar,Hyderabad,,Mobile,Samsung Galaxy M34,14999,4,10,COD,4
+1112,Sneha Sharma,Hyderabad,2026-07-11,Kitchen,Induction Cooktop,,,20,UPI,2
+1161,Kavya Iyer,Mumbai,2026-06-08,Mobile,Redmi Note 13,16999,1,10,Net Banking,
+1138,Kavya Kumar,Kolkata,,Footwear,Nike Running Shoes,3995,2,15,Net Banking,
+1147,Vikram Gupta,Bengaluru,2026-08-12,Audio,Sony Earbuds,4490,1,20,UPI,4
+1416,Sneha Patel,Kolkata,2026-09-15,Kitchen,Steel Flask,749,3,10,UPI,3
+1099,Rahul Gupta,Chennai,2026-08-31,Apparel,Levi's Jeans,2299,2,0,Net Banking,4
+1414,Aditya Rao,Mumbai,2026-01-30,Apparel,Levi's Jeans,2299,3,20,Credit Card,4
+1013,Pooja Sharma,Delhi,2026-05-24,Mobile,Samsung Galaxy M34,14999,1,0,COD,5
+1423,Priya Gupta,Delhi,2026-09-22,Kitchen,Steel Flask,749,2,0,Net Banking,1
+1086,Rohan Iyer,Bengaluru,,Footwear,Nike Running Shoes,3995,1,0,COD,2
+1314,Sneha Das,Pune,2026-07-29,Apparel,Cotton Kurti,899,2,15,Debit Card,3
+1475,Rohan Kumar,Pune,2026-06-03,Mobile,Samsung Galaxy M34,14999,1,0,Credit Card,4
+1122,Pooja Rao,Delhi,2026-03-31,Footwear,Nike Running Shoes,3995,1,15,Credit Card,
+1261,Sneha Sharma,Kolkata,2026-04-26,Apparel,Cotton Kurti,899,4,0,UPI ,4
+1034,Aarav Rao,Chennai,2026-02-20,Footwear,Nike Running Shoes,3995,3,10,Credit Card,5
+1066,Priya Sharma,Pune,2026-07-13,Kitchen,Steel Flask,749,1,0,Credit Card,2
+1377,Karthik Patel,Pune,2026-10-15,Apparel,Levi's Jeans,2299,2,20,Debit Card,4
+1011,Pooja Gupta,Mumbai,2026-09-03,Footwear,Nike Running Shoes,3995,2,0,Credit Card,5
+1130,Arjun Sharma,Bengaluru,2026-02-21,Books,Atomic Habits,499,1,15,debit card,4
+1338,Vikram Kumar,Chennai,2026-09-05,Audio,Sony Earbuds,4490,,5,Debit Card,5
+1191,Priya Rao,Mumbai,2026-09-27,Audio,boAt Headphones,1499,1,0,COD,5
+1160,Aarav Gupta,Delhi,,Mobile,Redmi Note 13,16999,3,20,net banking,4
+1283,Sneha Das,Pune,2026-02-25,Audio,Sony Earbuds,,1,5,COD,4
+1033,Sneha Rao,,2026-07-15,Kitchen,Induction Cooktop,2799,2,20,UPI,1
+1205,Karthik Sharma,Bengaluru,2026-06-14,Audio,boAt Headphones,1499,1,15,Debit Card,3
+1046,Aarav Patel,Delhi,2026-08-04,Kitchen,Induction Cooktop,2799,1,0,UPI ,4
+1291,Pooja Iyer,Delhi,,Books,Atomic Habits,499,1,20,Debit Card,4
+1060, Rahul Patel ,Mumbai,2026-07-27,Apparel,Cotton Kurti,899,1,10,Credit Card,
+1192,Kavya Patel,chennai,2026-05-20,Mobile,Redmi Note 13,16999,1,5,Credit Card,2
+1244,Rohan Das,Delhi,2026-07-01,Apparel,Levi's Jeans,2299,1,0,Debit Card ,3
+1329,Pooja Sharma,Mumbai,2026-08-05,Audio,Sony Earbuds,4490,1,0,Credit Card,4
+1047,Arjun Reddy,Mumbai,2026-09-11,Audio,Sony Earbuds,4490,1,0,Credit Card,5
+1375, Divya Patel ,Kolkata,2026-08-27,Apparel,Cotton Kurti,,4,15,Debit Card,3
+1279,Aditya Reddy,bengaluru,2026-08-21,Books,Atomic Habits,,1,0,Net Banking,5
+1483,sneha kumar,Chennai,2026-06-08,Apparel,Levi's Jeans,2299,4,0,Debit Card,5
+1463,Neha Rao,Bengaluru,2026-03-03,Mobile,Redmi Note 13,16999,1,10,Debit Card,
+1417,Neha Kumar,Hyderabad,,Mobile,Samsung Galaxy M34,14999,4,10,COD,4
+1043,Meera Sharma,Hyderabad,2026-07-20,Mobile,Redmi Note 13,16999,4,10,Net Banking,3
+1129,Karthik Patel,Hyderabad,2026-01-11,Kitchen,Steel Flask,,1,10,Credit Card,5
+1074,Vikram Reddy,Bengaluru,2026-01-25,Footwear,Nike Running Shoes,3995,3,15,COD,4
+1346,Karthik Patel,Pune,2026-05-04,Apparel,Levi's Jeans,2299,3,0,COD,5
+1301,Priya Sharma,Mumbai,2026-03-26,Apparel,Levi's Jeans,2299,2,5,Credit Card,5
+1460,Rahul Iyer,Chennai,2026-06-26,Audio,Sony Earbuds,4490,1,0,COD,5
+1313,Rohan Sharma,Delhi,2026-09-22,Kitchen,Steel Flask,749,2,0,Credit Card,4
+1120,Ananya Singh,Chennai,2026-05-03,Footwear,Nike Running Shoes,3995,,10,credit card,4
+1491, Aarav Kumar ,chennai,2026-07-17,Audio,Sony Earbuds,4490,1,5,COD,4
+1094,Divya Reddy,bengaluru,2026-03-20,Apparel,Levi's Jeans,2299,4,10,Debit Card,
+1095,Rahul Nair,Mumbai,2026-02-21,Footwear,Nike Running Shoes,3995,1,0,Net Banking,5
+1179,Priya Rao,Bengaluru,,Apparel,Levi's Jeans,2299,1,15,Debit Card ,3
+1076,Sneha Iyer,Mumbai,2026-04-09,Apparel,Levi's Jeans,2299,1,15,COD,4
+1393,NEHA IYER,Mumbai,2026-03-03,Kitchen,Induction Cooktop,2799,1,5,Credit Card,1
+1058,Sneha Nair,Hyderabad,2026-04-15,Mobile,Samsung Galaxy M34,14999,4,5,UPI,4
+1152,Aditya Singh,Chennai,,Apparel,Levi's Jeans,2299,1,0,Credit Card,5
+1361,Rohan Das,Mumbai,2026-03-24,Audio,Sony Earbuds,4490,2,15,COD,5
+1348, Karthik Kumar ,Delhi,2026-05-29,Kitchen,Induction Cooktop,2799,2,5,Debit Card,3
+1220,Ananya Iyer,Delhi,2026-04-12,Audio,Sony Earbuds,4490,3,5,Credit Card,2
+1409,Pooja Iyer,Pune,2026-04-16,Kitchen,Induction Cooktop,2799,2,10,Debit Card,3
+1402,Priya Das,Delhi,2026-07-31,Kitchen,Induction Cooktop,2799,2,10,Debit Card,3
+1299,Rohan Das,Delhi,2026-10-15,Apparel,Cotton Kurti,899,1,0,Credit Card,5
+1234,Vikram Singh,Kolkata,2026-07-22,Apparel,Levi's Jeans,2299,4,5,Net Banking,2
+1495,Kavya Reddy,Kolkata,2026-03-26,Kitchen,Steel Flask,749,3,20,Credit Card,2
+1150,Vikram Sharma,Chennai,2026-02-14,Apparel,Cotton Kurti,899,4,0,Credit Card,
+1170,Divya Reddy,Kolkata,2026-03-28,Apparel,Levi's Jeans,2299,3,5,Debit Card,
+1211,Aditya Patel,Hyderabad,2026-04-29,Audio,boAt Headphones,1499,1,5,COD,3
+1252,Aarav Kumar,Kolkata,2026-01-13,Audio,Sony Earbuds,4490,4,15,Credit Card,5
+1340,Aditya Gupta,Delhi,2026-08-21,Footwear,Nike Running Shoes,3995,1,5,Debit Card,
+1062,Aarav Rao,Bengaluru,2026-01-28,Apparel,Levi's Jeans,2299,3,10,Net Banking,5
+1137,Divya Singh,Chennai,2026-04-29,Books,Atomic Habits,499,,5,UPI,
+1275,Sneha Singh,Delhi,2026-09-26,Apparel,Levi's Jeans,,3,0,Debit Card,1
+1163,Aditya Rao,Bengaluru,2026-04-08,Kitchen,Induction Cooktop,2799,3,5,Credit Card,1
+1455,Pooja Sharma,Hyderabad,2026-07-06,Mobile,Samsung Galaxy M34,14999,1,0,Debit Card,4
+1359,Vikram Singh,Kolkata,2026-10-24,Books,Atomic Habits,499,1,10,Credit Card,1
+1154,Divya Das,Mumbai,2026-05-06,Mobile,Samsung Galaxy M34,14999,1,5,UPI,4
+1093,Neha Rao,Delhi,2026-04-28,Apparel,Levi's Jeans,2299,3,10,Debit Card,4
+1429,Arjun Das,Delhi,2026-09-21,Audio,boAt Headphones,1499,1,15,Debit Card,4
+1467,Divya Singh,Delhi,2026-05-03,Apparel,Cotton Kurti,899,1,0,Debit Card,4
+1021,Rahul Gupta,Delhi,2026-05-10,Audio,boAt Headphones,1499,2,0,Credit Card,2
+1178,Vikram Nair,Bengaluru,2026-10-20,Footwear,Nike Running Shoes,3995,3,5,Net Banking,3
+1425,Divya Sharma,Delhi,2026-01-27,Audio,boAt Headphones,1499,4,10,Debit Card,4
+1180,SNEHA SHARMA,,,Audio,boAt Headphones,1499,,15,UPI,3
+1386,Arjun Sharma,Mumbai,2026-01-20,Apparel,Levi's Jeans,2299,4,10,net banking,3
+1068,ROHAN NAIR,Bengaluru,2026-07-12,Apparel,Levi's Jeans,2299,4,5,Credit Card,5
+1098,Rohan Gupta,Delhi,2026-01-11,Mobile,Samsung Galaxy M34,14999,1,20,Net Banking,4
+1263,Pooja Iyer,Mumbai,2026-07-09,Audio,boAt Headphones,1499,1,5,Debit Card,
+1389,Divya Sharma,Hyderabad,2026-06-07,Apparel,Levi's Jeans,2299,1,15,Net Banking,5
+1144,Meera Das,Pune,,Apparel,Cotton Kurti,899,1,10,UPI,1
+1267,Meera Gupta,Bengaluru,2026-04-16,Mobile,Redmi Note 13,16999,3,5,Debit Card,2
+1207,NEHA GUPTA,Delhi,2026-08-22,Audio,Sony Earbuds,,3,0,net banking,4
+1387,Divya Singh,Chennai,2026-06-11,Books,Atomic Habits,499,2,20,upi,4
+1215,Karthik Iyer,Delhi,,Apparel,Cotton Kurti,899,1,5,Debit Card,3
+1223,Sneha Patel,Pune,2026-08-23,Audio,Sony Earbuds,4490,1,10,Net Banking,1
+1388,Divya Sharma,Hyderabad,2026-08-29,Mobile,Redmi Note 13,16999,1,15,Debit Card,5
+1056,SNEHA KUMAR,Bengaluru,2026-04-29,Kitchen,Steel Flask,749,3,10,UPI,2
+1216,Sneha Reddy,Bengaluru,2026-09-12,Audio,boAt Headphones,1499,2,15,Debit Card,4
+1258,Rahul Reddy,Delhi,2026-04-22,Audio,Sony Earbuds,4490,4,0,Debit Card,4
+1134,Pooja Reddy,Delhi,2026-04-26,Kitchen,Steel Flask,749,2,5,Credit Card,4
+1364,Aditya Sharma,Hyderabad,2026-06-18,Mobile,Redmi Note 13,16999,2,20,UPI ,1
+1282,Aarav Patel,Pune,2026-02-06,Footwear,Nike Running Shoes,3995,1,0,COD,3
+1333,Karthik Reddy,Chennai,2026-07-28,Audio,Sony Earbuds,4490,2,20,UPI,4
+1024,Vikram Sharma,Bengaluru,2026-05-14,Mobile,Redmi Note 13,16999,2,0,UPI,4
+1071,Vikram Reddy,Pune,2026-07-02,Kitchen,Steel Flask,749,1,10,Net Banking,4
+1209,Neha Iyer,Pune,2026-04-24,Kitchen,Induction Cooktop,2799,4,0,Debit Card,3
+1471,divya singh,Kolkata,2026-02-05,Kitchen,Steel Flask,749,1,15,UPI,4
+1023,Vikram Sharma,Kolkata,2026-05-19,Audio,boAt Headphones,1499,4,10,Credit Card,4
+1222,Aditya Das,Kolkata,2026-08-11,Audio,boAt Headphones,1499,4,20,COD,5
+1208,Divya Das,Bengaluru,2026-07-27,Kitchen,Induction Cooktop,2799,1,0,COD,3
+1044,Priya Kumar,Bengaluru,2026-01-01,Mobile,Samsung Galaxy M34,14999,1,15,Credit Card,4
+1260,Arjun Reddy,Mumbai,2026-09-19,Kitchen,Induction Cooktop,2799,4,10,Debit Card,2
+1272,Kavya Iyer,Mumbai,2026-03-11,Kitchen,Steel Flask,749,1,0,Net Banking,3
+1421, Ananya Das ,Pune,2026-09-19,Mobile,Redmi Note 13,,2,0,Net Banking,3
+1106,rahul nair,Delhi,2026-01-17,Mobile,Samsung Galaxy M34,14999,1,0,UPI,
+1073,Aarav Singh,Bengaluru,2026-05-02,Audio,boAt Headphones,1499,1,0,Credit Card,5
+1246,Arjun Singh,bengaluru,,Apparel,Cotton Kurti,899,1,0,COD,2
+1354,Rohan Kumar,Bengaluru,2026-01-09,Mobile,Samsung Galaxy M34,14999,,10,Net Banking,5
+1449,Sneha Nair,Chennai,2026-02-26,Apparel,Levi's Jeans,2299,1,15,Debit Card,4
+1335, Meera Singh ,Bengaluru,2026-01-13,Audio,boAt Headphones,1499,2,20,Credit Card,2
+1468,Kavya Das,,2026-10-27,Books,Atomic Habits,499,1,20,Net Banking,
+1284,Sneha Iyer,Bengaluru,2026-06-09,Audio,Sony Earbuds,4490,1,0,Debit Card,3
+1236,Neha Gupta,Pune,2026-04-06,Apparel,Levi's Jeans,2299,2,20,Credit Card,4
+1406,Sneha Nair,Kolkata,2026-05-21,Apparel,Levi's Jeans,,1,20,Net Banking,2
+1226,Vikram Gupta,Kolkata,2026-07-05,Audio,boAt Headphones,1499,1,5,Credit Card,5
+1448,pooja iyer,Hyderabad,2026-08-21,Kitchen,Induction Cooktop,2799,,5,COD,1
+1108,Neha Das,Pune,2026-01-08,Apparel,Levi's Jeans,2299,2,5,Credit Card,4
+1379,Divya Kumar,Pune,2026-09-02,Audio,Sony Earbuds,4490,4,0,Debit Card,3
+1440,Rohan Nair,Mumbai,2026-07-10,Mobile,Redmi Note 13,16999,1,20,Debit Card,5
+1188,Aditya Nair,Kolkata,2026-02-15,Footwear,Nike Running Shoes,3995,1,10,Debit Card,3
+1199,Neha Kumar,Pune,2026-01-04,Audio,boAt Headphones,1499,,10,Credit Card,3
+1478, Aarav Iyer ,Chennai,2026-04-16,Audio,boAt Headphones,,1,10,Debit Card,4
+1090,Meera Kumar,Delhi,2026-07-09,Mobile,Samsung Galaxy M34,14999,1,10,Net Banking,5
+1297,Aditya Reddy,Hyderabad,2026-01-18,Books,Atomic Habits,499,2,15,COD,1
+1040,Rahul Singh,Pune,2026-03-27,Mobile,Redmi Note 13,16999,1,0,Credit Card,5
+1437,Aarav Iyer,Bengaluru,2026-06-05,Audio,boAt Headphones,1499,4,20,Debit Card,5
+1466,KARTHIK REDDY,Bengaluru,2026-02-19,Mobile,Redmi Note 13,16999,1,15,UPI,5
+1472,Kavya Patel,Hyderabad,2026-07-27,Footwear,Nike Running Shoes,3995,1,20,Net Banking,3
+1421, Ananya Das ,Pune,2026-09-19,Mobile,Redmi Note 13,,2,0,Net Banking,3
+1465,Aditya Rao,Chennai,2026-06-05,Audio,Sony Earbuds,,1,0,Net Banking,4
+1031,arjun kumar,delhi,2026-01-09,Books,Atomic Habits,499,4,20,net banking,
+1276,Rohan Rao,Pune,2026-04-30,Apparel,Levi's Jeans,2299,1,0,COD,4
+1397,Arjun Gupta,Chennai,2026-07-17,Audio,boAt Headphones,1499,1,10,UPI,4
+1477,MEERA KUMAR,Mumbai,2026-09-29,Footwear,Nike Running Shoes,3995,2,15,Debit Card,5
+1103,Rahul Das,Kolkata,2026-09-12,Mobile,Samsung Galaxy M34,14999,2,0,Net Banking,2
+1381,Meera Nair,Kolkata,2026-01-30,Audio,Sony Earbuds,4490,2,0,Debit Card,2
+1247,ARJUN REDDY,Hyderabad,2026-06-23,Apparel,Levi's Jeans,2299,2,10,Net Banking,3
+1167,Pooja Reddy,Delhi,2026-05-10,Audio,Sony Earbuds,4490,1,15,UPI,4
+1459,Aditya Gupta,mumbai,,Mobile,Redmi Note 13,16999,,10,Debit Card,5
+1485,Kavya Iyer,Chennai,2026-02-23,Audio,Sony Earbuds,4490,1,0,Credit Card,2
+1092,Rohan Iyer,Delhi,2026-04-09,Mobile,Redmi Note 13,16999,3,15,COD,3
+1461,Rahul Nair,Pune,,Mobile,Samsung Galaxy M34,14999,4,10,UPI,4
+1343,Rohan Gupta,Pune,2026-03-03,Kitchen,Steel Flask,749,1,10,UPI,4
+1323,Rohan Rao,Pune,2026-05-25,Books,Atomic Habits,499,2,15,debit card,3
+1240,Vikram Gupta,Pune,2026-09-29,Apparel,Levi's Jeans,2299,1,0,Net Banking,3
+1281,Vikram Reddy,Chennai,2026-01-27,Mobile,Redmi Note 13,16999,1,20,Debit Card,4
+1496,Aditya Das,Mumbai,2026-02-23,Kitchen,Induction Cooktop,2799,2,5,Net Banking,4
+1367,Rahul Singh,Delhi,,Mobile,Samsung Galaxy M34,14999,2,10,UPI,4
+1182,Rahul Gupta,Kolkata,2026-08-01,Mobile,Samsung Galaxy M34,14999,3,20,net banking,4
+1070,Aditya Das,Chennai,,Apparel,Levi's Jeans,2299,1,0,UPI,
+1405,Vikram Gupta,Mumbai,2026-04-30,Kitchen,Induction Cooktop,2799,1,10,Debit Card,3
+1450, Aarav Das ,Mumbai,2026-08-25,Mobile,Redmi Note 13,16999,3,5,Net Banking,
+1390,Kavya Kumar,Delhi,2026-05-29,Mobile,Samsung Galaxy M34,14999,1,5,UPI,1
+1067,Ananya Das,kolkata,2026-03-23,Footwear,Nike Running Shoes,3995,2,5,Debit Card,5
+1081,DIVYA NAIR,Chennai,2026-08-12,Audio,boAt Headphones,1499,2,0,UPI,1
+1266,Divya Singh,Mumbai,2026-01-31,Mobile,Redmi Note 13,16999,2,0,COD,5
+1379,Divya Kumar,Pune,2026-09-02,Audio,Sony Earbuds,4490,4,0,Debit Card,3
+1482,Pooja Patel,,2026-05-26,Kitchen,Steel Flask,749,1,15,UPI,1
+1288,Rahul Reddy,Hyderabad,2026-08-12,Apparel,Levi's Jeans,2299,1,0,Net Banking ,2
+1164,Meera Sharma,Hyderabad,2026-03-26,Audio,boAt Headphones,1499,1,0,COD,5
+1492,Vikram Gupta,mumbai,2026-08-15,Books,Atomic Habits,499,3,5,Debit Card,4
+1107,Meera Rao,Mumbai,2026-03-16,Audio,boAt Headphones,1499,1,20,UPI,4
+1326,Arjun Iyer,Bengaluru,2026-10-21,Mobile,Samsung Galaxy M34,14999,1,0,Credit Card,3
+1296,aditya nair,Kolkata,2026-10-21,Apparel,Levi's Jeans,2299,2,15,UPI ,5
+1100, Ananya Patel ,Delhi,2026-03-02,Kitchen,Induction Cooktop,2799,1,5,Debit Card,4
+1008,Vikram Sharma,Pune,2026-08-03,Audio,boAt Headphones,1499,1,15,Net Banking,4
+1243,Sneha Nair,Delhi,,Audio,Sony Earbuds,4490,3,0,debit card,5
+1474,Rahul Reddy,Bengaluru,2026-10-17,Books,Atomic Habits,499,4,0,Net Banking,4
+1006, Meera Nair ,Mumbai,2026-06-27,Apparel,Cotton Kurti,899,2,5,upi,5
+1464,neha das,Delhi,2026-03-26,Books,Atomic Habits,499,4,20,Net Banking,
+1097,Meera Iyer,Pune,2026-05-07,Kitchen,Induction Cooktop,2799,1,15,COD,1
+1434,Neha Reddy,Bengaluru,2026-07-02,Apparel,Cotton Kurti,899,1,20,Net Banking,3
+1253,Priya Patel,Chennai,2026-02-15,Mobile,Redmi Note 13,,1,5,Debit Card,4
+1476,Karthik Nair,Pune,2026-01-23,Kitchen,Induction Cooktop,2799,2,5,COD,1
+1298,Neha Sharma,Delhi,2026-07-07,Audio,Sony Earbuds,4490,1,10,COD,2
+1336,Vikram Iyer,Bengaluru,2026-08-13,Kitchen,Induction Cooktop,2799,1,0,Credit Card,5
+1374,Vikram Kumar,Hyderabad,2026-09-18,Footwear,Nike Running Shoes,3995,1,15,UPI,4
+1332,Aarav Gupta,delhi,2026-02-22,Mobile,Samsung Galaxy M34,14999,3,20,Net Banking,3
+1286,Pooja Rao,Bengaluru,2026-06-09,Kitchen,Steel Flask,749,1,20,UPI,5
+1399,Aditya Gupta,Delhi,2026-03-05,Apparel,Cotton Kurti,899,3,20,Net Banking,2
+1403,Meera Das,Bengaluru,2026-04-16,Kitchen,Steel Flask,749,4,0,upi,4
+1005,arjun das,Pune,2026-06-24,Apparel,Levi's Jeans,2299,2,10,Debit Card,5
+1109,Vikram Singh,Kolkata,2026-01-22,Audio,boAt Headphones,1499,4,0,Debit Card,5
+1168,Rahul Reddy,Delhi,2026-03-10,Kitchen,Induction Cooktop,2799,2,15,Net Banking,2
+1131,Priya Rao,Pune,2026-10-01,Books,Atomic Habits,499,2,0,Credit Card,3
+1469,Vikram Gupta,Delhi,2026-04-16,Apparel,Cotton Kurti,899,1,5,COD,3
+1445,ROHAN SHARMA,Bengaluru,2026-09-02,Apparel,Levi's Jeans,2299,1,15,COD,5
+1404,rohan patel,Chennai,2026-07-14,Mobile,Redmi Note 13,,2,20,Credit Card,
+1270,Ananya Kumar,Kolkata,2026-04-19,Kitchen,Induction Cooktop,2799,1,0,Net Banking,5
+1190,KARTHIK GUPTA,Mumbai,2026-06-21,Apparel,Cotton Kurti,899,,0,UPI,1
+1312,Rohan Iyer,Pune,,Audio,boAt Headphones,1499,,15,UPI,1
+1159,vikram iyer,Kolkata,2026-02-06,Kitchen,Steel Flask,749,1,10,UPI,5
+1218,Divya Kumar,Delhi,2026-05-30,Mobile,Redmi Note 13,16999,1,0,Net Banking,
+1200,Arjun Nair,bengaluru,2026-05-11,Apparel,Levi's Jeans,2299,1,10,Credit Card,5
+1110,Karthik Patel,Hyderabad,,Audio,Sony Earbuds,4490,1,20,Net Banking,5
+1331,Rohan Iyer,Pune,2026-08-10,Footwear,Nike Running Shoes,3995,1,20,Debit Card,4
+1355,Divya Reddy,Chennai,2026-03-23,Mobile,Samsung Galaxy M34,14999,3,5,Debit Card,2
+1349,Arjun Das,chennai,2026-05-26,Footwear,Nike Running Shoes,3995,2,20,UPI,2
+1388,Divya Sharma,Hyderabad,2026-08-29,Mobile,Redmi Note 13,16999,1,15,Debit Card,5
+1126, Pooja Rao ,Bengaluru,2026-06-29,Mobile,Redmi Note 13,16999,3,0,UPI,4
+1439,Rahul Das,Mumbai,2026-10-18,Mobile,Redmi Note 13,16999,2,0,Debit Card,4
+1308,NEHA NAIR,Kolkata,2026-07-09,Mobile,Samsung Galaxy M34,14999,1,5,COD,
+1433,Divya Sharma,Bengaluru,2026-03-26,Mobile,Samsung Galaxy M34,14999,1,15,Net Banking,5
+1369,Kavya Patel,Delhi,2026-04-13,Apparel,Cotton Kurti,,2,20,Debit Card,4
+1027,Pooja Iyer,Bengaluru,2026-06-27,Apparel,Cotton Kurti,899,4,0,UPI,2
+1444,Neha Sharma,Hyderabad,2026-08-12,Apparel,Levi's Jeans,,3,15,Credit Card,3
+1438,Rohan Nair,Mumbai,2026-03-11,Apparel,Cotton Kurti,899,1,15,Net Banking,4
+1484,Kavya Rao,Pune,2026-02-23,Audio,boAt Headphones,,2,5,Debit Card,4
+1187,Karthik Patel,Delhi,2026-07-01,Audio,Sony Earbuds,4490,1,10,Credit Card,4
+1125,Sneha Reddy,Chennai,2026-04-04,Audio,Sony Earbuds,4490,,5,credit card,5
+1391,Divya Gupta,Pune,2026-03-14,Books,Atomic Habits,499,1,10,UPI,4
+1238,Kavya Nair,Bengaluru,2026-07-16,Audio,boAt Headphones,1499,1,20,Net Banking,5
+1063,Aarav Singh,Mumbai,2026-03-22,Kitchen,Steel Flask,749,1,0,COD,3
+1257,Priya Sharma,Pune,2026-08-06,Apparel,Levi's Jeans,2299,1,0,Debit Card,2
+1277,Rahul Patel,Hyderabad,2026-02-27,Footwear,Nike Running Shoes,3995,2,0,upi,5
+1039,Kavya Singh,Pune,2026-03-12,Kitchen,Induction Cooktop,2799,2,0,Debit Card,3
+1149,Divya Gupta,Mumbai,2026-05-07,Kitchen,Steel Flask,749,2,15,COD,3
+1278,Meera Sharma,Kolkata,2026-07-21,Audio,boAt Headphones,1499,1,20,Debit Card,4
+1051,Aarav Singh,Chennai,2026-08-26,Mobile,Samsung Galaxy M34,14999,4,0,UPI,3
+1054,Rohan Singh,Mumbai,2026-02-06,Mobile,Redmi Note 13,16999,2,0,Debit Card,2
+1104,Rohan Rao,Hyderabad,,Apparel,Cotton Kurti,899,1,20,UPI,3
+1264,Neha Singh,Bengaluru,,Apparel,Levi's Jeans,2299,1,0,COD,2
+1310,Sneha Sharma,Kolkata,2026-07-17,Kitchen,Induction Cooktop,2799,,20,COD ,3
+1142,Aarav Patel,kolkata,2026-09-12,Audio,boAt Headphones,1499,2,5,Net Banking,5
+1174,Ananya Rao,Chennai,2026-10-23,Apparel,Levi's Jeans,2299,2,5,COD,1
+1358,Kavya Singh,Hyderabad,2026-09-26,Audio,boAt Headphones,1499,2,0,Credit Card,5
+1462,Aditya Rao,Hyderabad,2026-10-20,Apparel,Levi's Jeans,2299,4,15,Debit Card ,1
+1320,Rahul Iyer,Mumbai,2026-05-14,Kitchen,Steel Flask,749,1,0,Debit Card,5
+1480,Pooja Kumar,Hyderabad,2026-04-18,Mobile,Redmi Note 13,16999,4,0,COD,5
+1012,Kavya Iyer,Chennai,2026-04-25,Apparel,Levi's Jeans,2299,2,15,Net Banking,3
+1175,Karthik Nair,Pune,2026-09-14,Mobile,Redmi Note 13,16999,1,15,Debit Card,5
+1500,Rohan Singh,Chennai,2026-01-12,Kitchen,Steel Flask,749,2,0,Debit Card,5
+1498,Kavya Singh,Chennai,2026-10-04,Footwear,Nike Running Shoes,3995,1,0,Credit Card,5
+1412,Rahul Gupta,Chennai,2026-03-03,Apparel,Levi's Jeans,2299,1,10,Net Banking,2
+1115,Pooja Patel,Pune,2026-01-20,Audio,boAt Headphones,1499,1,0,debit card,
+1431, Vikram Iyer ,Pune,2026-07-04,Audio,boAt Headphones,1499,2,15,COD,3
+1133,Rohan Patel,Chennai,2026-10-13,Apparel,Levi's Jeans,2299,2,5,Debit Card,
+1344,Rohan Sharma,Delhi,2026-04-07,Books,Atomic Habits,499,1,15,Credit Card,5
+1255,VIKRAM RAO,Kolkata,2026-03-10,Footwear,Nike Running Shoes,3995,4,5,Debit Card,4
+1032,Sneha Rao,Delhi,2026-01-02,Footwear,Nike Running Shoes,3995,4,0,COD,5
+1274,Divya Reddy,Pune,2026-05-05,Kitchen,Induction Cooktop,2799,3,15,COD,4
+1075,Ananya Nair,Delhi,2026-05-17,Mobile,Samsung Galaxy M34,14999,3,10,Net Banking,5
+1352,Vikram Kumar,Bengaluru,2026-03-10,Kitchen,Steel Flask,749,3,15,COD,3
+1038,Kavya Iyer,Mumbai,2026-05-17,Audio,Sony Earbuds,4490,2,5,COD ,4
+1184,Arjun Nair,Bengaluru,2026-05-10,Audio,boAt Headphones,1499,2,10,UPI,4
+1028,Pooja Nair,,2026-08-24,Mobile,Samsung Galaxy M34,14999,1,5,Credit Card,1
+1036,Meera Rao,Delhi,2026-01-13,Apparel,Cotton Kurti,899,1,10,Credit Card,5
+1231,Meera Gupta,Hyderabad,2026-06-15,Footwear,Nike Running Shoes,3995,4,15,Credit Card,1
+1451,Arjun Gupta,Pune,,Mobile,Redmi Note 13,16999,,10,Net Banking,
+1262,Rohan Sharma,Hyderabad,2026-09-04,Audio,boAt Headphones,,4,0,UPI,4
+1280,Vikram Patel,Mumbai,2026-01-13,Mobile,Samsung Galaxy M34,14999,1,0,upi,3
+1446,Aditya Kumar,Pune,2026-10-24,Kitchen,Induction Cooktop,2799,2,15,Debit Card,4
+1151,Rohan Singh,Kolkata,2026-07-02,Footwear,Nike Running Shoes,3995,4,10,COD,
+1273,pooja singh,Bengaluru,2026-01-27,Mobile,Redmi Note 13,16999,4,0,COD,4
+1079,Sneha Reddy,Delhi,2026-01-18,Mobile,Samsung Galaxy M34,14999,4,20,UPI,4
