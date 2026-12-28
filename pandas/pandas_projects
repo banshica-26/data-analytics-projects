@@ -1,0 +1,32 @@
+# Pandas Projects 🐼
+
+## Project Overview
+This folder contains hands-on projects using Python and Pandas for data manipulation, data cleaning, analysis, and extracting meaningful insights from datasets.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+## Key Concepts Covered
+- DataFrame and Series
+- Data Cleaning
+- Handling Missing Values
+- Data Filtering and Sorting
+- GroupBy and Aggregation
+- Data Analysis
+- Data Manipulation
+
+## Project Objectives
+- Explore and analyze datasets.
+- Clean and preprocess raw data.
+- Perform data manipulation using Pandas.
+- Identify patterns and meaningful insights.
+
+## Skills Demonstrated
+- Python Programming
+- Data Wrangling
+- Exploratory Data Analysis
+- Data Handling
+
